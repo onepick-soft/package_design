@@ -1,0 +1,94 @@
+@media(max-width:820px){
+ :root{--head:54px;--rail:calc(61px + env(safe-area-inset-bottom))}
+ .studio,.studio.collapsed{height:100dvh;display:flex;flex-direction:column;width:100%;overflow:hidden}
+ .app-header{padding:0 11px;gap:6px;flex:none;order:1;border-bottom:1px solid var(--line)}
+ .app-header .divider,.brand img+span,.app-header .project-title svg{display:none}
+ .app-header .brand{font-size:0;display:block;min-width:27px;padding:0}
+ .brand img{width:27px;height:27px}
+ .project-title{padding:5px;max-width:30vw;font-size:13px;gap:2px}
+ .title-input{padding:5px;width:29vw;font-size:13px}
+ .project-link{padding:0 4px}
+ .save-status{min-width:15px}
+ .save-status svg{width:14px;height:14px}
+ .undo-actions .icon-button{width:27px}
+ .undo-actions .icon-button svg{width:16px}
+ .export-cta{height:33px;padding:0 9px;font-size:12px;gap:4px;flex:none}
+ .export-cta svg{width:14px;height:14px}
+ .workspace{order:2;flex:1;min-height:0}
+ .tool-rail{order:4;flex-direction:row;gap:2px;flex:none;height:var(--rail);border-right:0;border-top:1px solid var(--line);padding:4px 5px calc(env(safe-area-inset-bottom) + 4px);overflow-x:auto;overflow-y:hidden}
+ .tool-rail>button{min-height:0;min-width:42px;font-size:10px;flex:1;gap:3px;border-radius:8px}
+ .tool-rail>button svg{width:19px;height:19px}
+ .rail-end,.restore-panel{display:none}
+ .property-panel{order:3;flex:none;width:100%;height:clamp(200px,43dvh,410px);display:flex;border:0;border-top:1px solid var(--line);box-shadow:0 -4px 16px #29223e08}
+ .panel-head{height:45px;min-height:45px;padding:0 12px 0 18px}
+ .panel-head h2{font-size:16px}
+ .panel-head svg{transform:rotate(-90deg)}
+ .panel-scroll{padding:0 18px 18px;scrollbar-width:thin}
+ .section{padding:14px 0}
+ .section:first-child{padding-top:4px}
+ .studio.focus .workspace{height:100dvh}
+ .workspace-status{height:32px;padding:0 10px;font-size:11px}
+ .workspace-status .model-status,.workspace-status .print-note,.workspace-status .divider{display:none}
+ .workspace-status .zoom{gap:1px}
+ .viewport-bar{top:10px}
+ .view-switch{padding:3px}
+ .view-switch button{min-height:29px;height:29px;font-size:12px;padding:0 11px}
+ .view-tools{padding:1px;right:10px}
+ .view-tools .icon-button{height:29px;width:29px}
+ .view-tools svg{height:15px;width:15px}
+ .flat-space{padding:53px 8px 9px;gap:4px}
+ .mode-split .work-area{flex-direction:column}
+ .mode-split .splitter{height:2px;width:auto;cursor:row-resize}
+ .mode-split .splitter svg{left:calc(50% - 10px);top:-22px;transform:rotate(90deg)}
+ .mode-split .splitter:before{inset:-8px 0}
+ .mode-split .flat-space{padding-bottom:4px}
+ .mode-split .flat-controls,.mode-split .legend,.mode-split .net-caption{display:none}
+ .mode-split .flat-space .dieline{padding:0 3px 7px}
+ .mode-split .playback{bottom:5px;padding:2px 5px}
+ .mode-split .lid-control button,.mode-split .lid-control label{height:26px}
+ .mode-split .lid-control svg{width:15px;height:15px}
+ .mode-split .lid-control output{font-size:11px}
+ .mode-split .timeline{padding:0;margin:0}
+ .mode-split .timeline-title .icon-button,.mode-split .timeline-buttons .icon-button{height:24px;width:24px}
+ .mode-split .timeline input{height:12px}
+ .mode-split .timeline+.lid-control{display:none}
+ .studio:not(.collapsed,.focus) .mode-split .playback{display:none}
+ .studio:not(.collapsed,.focus) .mode-split .workspace-status{display:none}
+ .studio:not(.collapsed,.focus) .mode-split .flat-space{flex-basis:clamp(28%,var(--split),72%)}
+ .studio:not(.collapsed,.focus) .viewport-bar{top:6px}
+ .toast{bottom:calc(var(--rail) + 8px);font-size:12px}
+ .model-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .choice-card .model-art{height:80px}
+ .choice-card{font-size:13px;padding:8px}
+ .dialog{max-width:96vw;max-height:94dvh;border-radius:16px}
+ .dialog-head{padding:17px 16px 12px;gap:7px}
+ .dialog-body{padding:3px 16px 19px}
+ .dialog-footer{gap:8px;padding:12px 16px;flex-wrap:wrap}
+ .dialog-footer .check{font-size:12px;display:flex;flex-wrap:wrap;max-width:60%;gap:5px}
+ .dialog-footer .check small{font-size:11px}
+ .template-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+ .sim-badge{top:50px}
+}
+@media(max-width:420px){
+ .app-header{gap:4px;padding:0 9px}
+ .app-header .project-title{max-width:29vw}
+ .export-cta svg{display:none}
+ .project-link .lucide{width:16px}
+}
+@media(max-width:360px){.save-status{display:none}.export-cta{padding:0 7px}.app-header .project-title{max-width:23vw}.tool-rail>button{min-width:40px}}
+@media(max-height:560px) and (max-width:820px){
+ :root{--rail:51px;--head:45px}
+ .studio:not(.collapsed,.focus) .property-panel{position:absolute;left:0;top:var(--head);bottom:var(--rail);height:auto;width:min(48vw,290px)}
+ .studio:not(.collapsed,.focus) .workspace{margin-left:min(48vw,290px)}
+ .work-area .playback{bottom:6px}
+ .workspace-status{display:none}
+ .tool-rail>button{font-size:10px}
+ .property-panel .panel-scroll{padding:0 12px}
+ .presets{flex-wrap:wrap}
+}
+@media (max-height:670px) and (max-width:820px){
+ .studio:not(.collapsed) .workspace-status{display:none}
+ .studio:not(.collapsed) .legend{display:none}
+ .studio:not(.collapsed) .flat-controls{padding:2px}
+}
+@media (min-width:821px) and (max-height:660px){.viewport-bar{top:12px}.playback{bottom:13px}.workspace-status{height:34px}}
